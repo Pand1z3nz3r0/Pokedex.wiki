@@ -1,3 +1,4 @@
+simulazione di un pokédex
 [Requisiti](Requisiti)
 
 [Responsabilità](Responsabilità)
