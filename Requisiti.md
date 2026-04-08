@@ -9,6 +9,8 @@ Se l’utente entra nel dettaglio di un Pokémon non ancora scoperto, quel Poké
 
 Nella schermata di dettaglio devono essere mostrate le informazioni del Pokémon selezionato. Dalla schermata di dettaglio l’utente deve poter tornare al menu generale tramite un comando dedicato. Dalla schermata di dettaglio l’utente deve poter passare al Pokémon scoperto successivo o precedente.
 La navigazione tra Pokémon scoperti deve essere circolare:
+<[!NOTA]
+<NOTA
 se l’utente si trova sull’ultimo Pokémon scoperto e richiede il successivo, il programma deve mostrare il primo Pokémon scoperto (e il contrario).
 
 Nel menu generale l’utente deve poter cercare un Pokémon per nome.
